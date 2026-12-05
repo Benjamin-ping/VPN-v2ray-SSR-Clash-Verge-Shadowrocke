@@ -43,7 +43,7 @@ Shadowrocket 是一款功能强大的 iOS/macOS 网络工具，深受广大用�
 <!-- ACCOUNTS_START -->
 ##### 💡 当前可用共享账号列表（系统自动更新）
 
-> 🕒 **上次刷新时间**：`2026-12-06 00:38:42` (北京时间，系统每 6 小时检测一次)
+> 🕒 **上次刷新时间**：`2026-12-06 06:48:35` (北京时间，系统每 6 小时检测一次)
 
 | 序号 | 地区 | 共享 Apple ID 账号 (双击全选) | 解锁密码 (点击展开) | 状态 |
 | :--- | :---: | :--- | :--- | :---: |
@@ -51,12 +51,12 @@ Shadowrocket 是一款功能强大的 iOS/macOS 网络工具，深受广大用�
 | 2 | 美区 | <code>quodonnell@gmail.com</code> | <details><summary>🔑 <code>Dd•••••••</code></summary><code>Dd10096da</code></details> | 🟢 正常 |
 | 3 | 美区 | <code>DeborazpiHarr967@icloud.com</code> | <details><summary>🔑 <code>VG••••••••</code></summary><code>VG7j2eeg4C</code></details> | 🟢 正常 |
 | 4 | 美区 | <code>david7zksmunoz@hotmail.com</code> | <details><summary>🔑 <code>x5••••••••</code></summary><code>x5Qt9ch9m9</code></details> | 🟢 正常 |
-| 5 | 美区 | <code>orprobeso50@outlook.com</code> | <details><summary>🔑 <code>6E••••••••</code></summary><code>6EJG1crZbk</code></details> | 🟢 正常 |
-| 6 | 美区 | <code>stevensnjjt1@gmail.com</code> | <details><summary>🔑 <code>FP••••••••</code></summary><code>FP5a6bmVH4</code></details> | 🟢 正常 |
-| 7 | 美区 | <code>qfpcwzp942@163.com</code> | <details><summary>🔑 <code>mx••••••••</code></summary><code>mxhp8mP9BJ</code></details> | 🟢 正常 |
-| 8 | 美区 | <code>uchtredmagowandf5018@gmail.com</code> | <details><summary>🔑 <code>Y3••••••••</code></summary><code>Y3B9gtum4K</code></details> | 🟢 正常 |
-| 9 | 美区 | <code>leeloser@163.com</code> | <details><summary>🔑 <code>PK••••••••••</code></summary><code>PK132AWneQ1u</code></details> | 🟢 正常 |
-| 10 | 美区 | <code>ymq1381@163.com</code> | <details><summary>🔑 <code>p6••••••••••</code></summary><code>p6pxCz41jm6B</code></details> | 🟢 正常 |
+| 5 | 美区 | <code>stevensnjjt1@gmail.com</code> | <details><summary>🔑 <code>FP••••••••</code></summary><code>FP5a6bmVH4</code></details> | 🟢 正常 |
+| 6 | 美区 | <code>qfpcwzp942@163.com</code> | <details><summary>🔑 <code>mx••••••••</code></summary><code>mxhp8mP9BJ</code></details> | 🟢 正常 |
+| 7 | 美区 | <code>uchtredmagowandf5018@gmail.com</code> | <details><summary>🔑 <code>Y3••••••••</code></summary><code>Y3B9gtum4K</code></details> | 🟢 正常 |
+| 8 | 美区 | <code>leeloser@163.com</code> | <details><summary>🔑 <code>PK••••••••••</code></summary><code>PK132AWneQ1u</code></details> | 🟢 正常 |
+| 9 | 美区 | <code>ymq1381@163.com</code> | <details><summary>🔑 <code>p6••••••••••</code></summary><code>p6pxCz41jm6B</code></details> | 🟢 正常 |
+| 10 | 美区 | <code>orprobeso50@outlook.com</code> | <details><summary>🔑 <code>6E••••••••</code></summary><code>6EJG1crZbk</code></details> | 🟢 正常 |
 | 11 | 美区 | <code>ancq61nufio@gmail.com</code> | <details><summary>🔑 <code>Ma••••••••</code></summary><code>Ma3ZMvZu2w</code></details> | 🟢 正常 |
 | 12 | 美区 | <code>sonatawang@163.com</code> | <details><summary>🔑 <code>PE••••••••••</code></summary><code>PEW7Mb6bCAsr</code></details> | 🟢 正常 |
 | 13 | 美区 | <code>qian2007495zhan@163.com</code> | <details><summary>🔑 <code>Ck••••••••</code></summary><code>CkMNTrafY8</code></details> | 🟢 正常 |
@@ -87,21 +87,21 @@ Shadowrocket 是一款功能强大的 iOS/macOS 网络工具，深受广大用�
 | 38 | 美区 | <code>ly901@163.com</code> | <details><summary>🔑 <code>ef••••••••••</code></summary><code>efB9g8caa7vN</code></details> | 🟢 正常 |
 | 39 | 美区 | <code>KevizpiMe644@icloud.com</code> | <details><summary>🔑 <code>jB••••••••</code></summary><code>jBh1Vj8EH3</code></details> | 🟢 正常 |
 | 40 | 美区 | <code>zhang356105@163.com</code> | <details><summary>🔑 <code>M8••••••••••</code></summary><code>M83gVXvu1vZn</code></details> | 🟢 正常 |
-| 41 | 美区 | <code>lambertruth282@gmail.com</code> | <details><summary>🔑 <code>2f••••••••</code></summary><code>2fCnKFRFKR</code></details> | 🟢 正常 |
-| 42 | 美区 | <code>madelyncravenlgzx5364@gmail.com</code> | <details><summary>🔑 <code>vN••••••••</code></summary><code>vN151Vd7Dy</code></details> | 🟢 正常 |
-| 43 | 美区 | <code>REBELPRIDE79@hotmail.com</code> | <details><summary>🔑 <code>6C••••••••</code></summary><code>6CFTdyJpNA</code></details> | 🟢 正常 |
-| 44 | 美区 | <code>wusansilang@163.com</code> | <details><summary>🔑 <code>nw••••••••••</code></summary><code>nwz5zuGJWT4Z</code></details> | 🟢 正常 |
-| 45 | 美区 | <code>eci9889@163.com</code> | <details><summary>🔑 <code>aM••••••••••</code></summary><code>aMbeC72f7JRr</code></details> | 🟢 正常 |
-| 46 | 美区 | <code>jy359840651@163.com</code> | <details><summary>🔑 <code>Dd•••••••</code></summary><code>Dd1927013</code></details> | 🟢 正常 |
-| 47 | 美区 | <code>xueweimin18@163.com</code> | <details><summary>🔑 <code>8W••••••••••</code></summary><code>8WhEUXG2Skwt</code></details> | 🟢 正常 |
-| 48 | 美区 | <code>tieshamorwaywi6420@gmail.com</code> | <details><summary>🔑 <code>6Z••••••••</code></summary><code>6ZRcWustJ4</code></details> | 🟢 正常 |
-| 49 | 美区 | <code>wxrlta@163.com</code> | <details><summary>🔑 <code>2a••••••••••</code></summary><code>2a8eDpKh18H3</code></details> | 🟢 正常 |
-| 50 | 美区 | <code>qfvblj2968@163.com</code> | <details><summary>🔑 <code>1q••••••••</code></summary><code>1qNQ2sDUJ1</code></details> | 🟢 正常 |
-| 51 | 美区 | <code>bzj0326@163.com</code> | <details><summary>🔑 <code>9t••••••••••</code></summary><code>9tuZq3ANrsyH</code></details> | 🟢 正常 |
-| 52 | 美区 | <code>andersenproschvc2764@gmail.com</code> | <details><summary>🔑 <code>FA••••••••</code></summary><code>FAy8cCAE8R</code></details> | 🟢 正常 |
-| 53 | 美区 | <code>kojklf@163.com</code> | <details><summary>🔑 <code>YY••••••••••</code></summary><code>YY7q3pExF3nZ</code></details> | 🟢 正常 |
-| 54 | 美区 | <code>luojiale1999@163.com</code> | <details><summary>🔑 <code>FA••••••••••</code></summary><code>FAP254ezpzeW</code></details> | 🟢 正常 |
-| 55 | 美区 | <code>MirandzpiHugh848@icloud.com</code> | <details><summary>🔑 <code>sp••••••••</code></summary><code>spkV7Q52C1</code></details> | 🟢 正常 |
+| 41 | 美区 | <code>madelyncravenlgzx5364@gmail.com</code> | <details><summary>🔑 <code>vN••••••••</code></summary><code>vN151Vd7Dy</code></details> | 🟢 正常 |
+| 42 | 美区 | <code>REBELPRIDE79@hotmail.com</code> | <details><summary>🔑 <code>6C••••••••</code></summary><code>6CFTdyJpNA</code></details> | 🟢 正常 |
+| 43 | 美区 | <code>wusansilang@163.com</code> | <details><summary>🔑 <code>nw••••••••••</code></summary><code>nwz5zuGJWT4Z</code></details> | 🟢 正常 |
+| 44 | 美区 | <code>eci9889@163.com</code> | <details><summary>🔑 <code>aM••••••••••</code></summary><code>aMbeC72f7JRr</code></details> | 🟢 正常 |
+| 45 | 美区 | <code>jy359840651@163.com</code> | <details><summary>🔑 <code>Dd•••••••</code></summary><code>Dd1927013</code></details> | 🟢 正常 |
+| 46 | 美区 | <code>lambertruth282@gmail.com</code> | <details><summary>🔑 <code>2f••••••••</code></summary><code>2fCnKFRFKR</code></details> | 🟢 正常 |
+| 47 | 美区 | <code>tieshamorwaywi6420@gmail.com</code> | <details><summary>🔑 <code>6Z••••••••</code></summary><code>6ZRcWustJ4</code></details> | 🟢 正常 |
+| 48 | 美区 | <code>wxrlta@163.com</code> | <details><summary>🔑 <code>2a••••••••••</code></summary><code>2a8eDpKh18H3</code></details> | 🟢 正常 |
+| 49 | 美区 | <code>qfvblj2968@163.com</code> | <details><summary>🔑 <code>1q••••••••</code></summary><code>1qNQ2sDUJ1</code></details> | 🟢 正常 |
+| 50 | 美区 | <code>bzj0326@163.com</code> | <details><summary>🔑 <code>9t••••••••••</code></summary><code>9tuZq3ANrsyH</code></details> | 🟢 正常 |
+| 51 | 美区 | <code>andersenproschvc2764@gmail.com</code> | <details><summary>🔑 <code>FA••••••••</code></summary><code>FAy8cCAE8R</code></details> | 🟢 正常 |
+| 52 | 美区 | <code>kojklf@163.com</code> | <details><summary>🔑 <code>YY••••••••••</code></summary><code>YY7q3pExF3nZ</code></details> | 🟢 正常 |
+| 53 | 美区 | <code>luojiale1999@163.com</code> | <details><summary>🔑 <code>FA••••••••••</code></summary><code>FAP254ezpzeW</code></details> | 🟢 正常 |
+| 54 | 美区 | <code>MirandzpiHugh848@icloud.com</code> | <details><summary>🔑 <code>sp••••••••</code></summary><code>spkV7Q52C1</code></details> | 🟢 正常 |
+| 55 | 美区 | <code>xueweimin18@163.com</code> | <details><summary>🔑 <code>8W••••••••••</code></summary><code>8WhEUXG2Skwt</code></details> | 🟢 正常 |
 | 56 | 美区 | <code>pamela53chadwickmjj@outlook.com</code> | <details><summary>🔑 <code>ef••••••••</code></summary><code>ef6BRTCpTj</code></details> | 🟢 正常 |
 | 57 | 美区 | <code>miastnley@gmail.com</code> | <details><summary>🔑 <code>Dd•••••••</code></summary><code>Dd13c8e6d</code></details> | 🟢 正常 |
 | 58 | 美区 | <code>BettyGarcia5be56@gmail.com</code> | <details><summary>🔑 <code>44••••••••••••</code></summary><code>44s4nrRa3yZnJ5</code></details> | 🟢 正常 |
